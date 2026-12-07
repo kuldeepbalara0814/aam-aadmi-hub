@@ -2,9 +2,9 @@ import subprocess,os,glob,shutil
 from PIL import Image,ImageFilter,ImageChops
 SRC="/root/.claude/projects/-root-myproject/memory/aam-aadmi-pipeline/assets/mascot_stop_thumbs.mp4"; MUS="/root/.claude/projects/-root-myproject/memory/aam-aadmi-pipeline/assets/music_suspense.mp3"
 T="/tmp/claude-0/s/866035224993/scratchpad/anim"; shutil.rmtree(T,ignore_errors=True)
-def seq(name,ss,dur):
+def seq(name,ss,dur,src=None):
     d=f"{T}/{name}"; os.makedirs(d)
-    subprocess.run(["ffmpeg","-v","error","-ss",str(ss),"-t",str(dur),"-i",SRC,"-vf","fps=24",f"{d}/%04d.png"],check=True)
+    subprocess.run(["ffmpeg","-v","error","-ss",str(ss),"-t",str(dur),"-i",src or SRC,"-vf","fps=24",f"{d}/%04d.png"],check=True)
     for f in glob.glob(d+"/*.png"):
         im=Image.open(f).convert("RGB"); r,g,bl=im.split()
         gt=lambda c,v:c.point(lambda p:255 if p>v else 0).convert("1")
@@ -26,16 +26,15 @@ def seq(name,ss,dur):
         out.crop((170,100,550,1190)).save(f)
     return d+"/%04d.png"
 A=9.42; B=19.64
-s=seq("stop",5.3,1.1)
-fr=sorted(glob.glob(f"{T}/stop/*.png"))
-for k,f in enumerate((fr[::-1]+fr+fr[::-1]),len(fr)+1): shutil.copy(f,f"{T}/stop/{k:04d}.png")
+s=seq("stop",1.3,6.6,SRC.replace("mascot_stop_thumbs","mascot_stop"))
+h=seq("hook",4.6,1.2,SRC.replace("mascot_stop_thumbs","mascot_stop"))
 t=seq("tip",8.6,7.2)
-ff=["ffmpeg","-v","error","-y","-i","hospital_apk_final.mp4",
- "-framerate","24","-i",s,"-framerate","24","-i",t,"-stream_loop","-1","-i",MUS,"-filter_complex",
- f"[1:v]scale=-1:800,setpts=PTS+{A}/TB[s];[2:v]scale=-1:720,setpts=PTS+{B}/TB[t];"
- f"[0:v][s]overlay=(W-w)/2:1100:eof_action=pass:enable='between(t,{A},{A+4.3})'[a];"
+ff=["ffmpeg","-v","error","-y","-i","hospital_apk_final.mp4","-framerate","24","-i",s,"-framerate","24","-i",t,"-stream_loop","-1","-i",MUS,"-framerate","24","-i",h,"-filter_complex",
+ f"[4:v]scale=-1:800,setpts=PTS+1.5/TB[h];[1:v]scale=-1:800,setpts=PTS*{4.4/6.6}+{A}/TB[s];[2:v]scale=-1:720,setpts=PTS+{B}/TB[t];"
+ f"[0:v][h]overlay=(W-w)/2:1100:eof_action=pass:enable='between(t,1.5,2.6)'[z];"
+ f"[z][s]overlay=(W-w)/2:1100:eof_action=pass:enable='between(t,{A},{A+4.4})'[a];"
  f"[a][t]overlay=(W-w)/2:1205:eof_action=pass:enable='between(t,{B},{B+7.2})',format=yuv420p[v];"
- f"[3:a]atrim=0:28.5,loudnorm=I=-33:TP=-8,afade=t=in:d=0.5,afade=t=out:st=27.3:d=1.2,aresample=48000[m];"
- f"[0:a][m]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89:level=disabled[au]",
- "-map","[v]","-map","[au]","-c:v","libx264","-preset","medium","-crf","20","-c:a","aac","-b:a","160k","-t","28.49","-movflags","+faststart","hospital_apk_v2.mp4"]
+ f"[3:a]atrim=0:28,volume=0.15,afade=t=in:d=0.3,aresample=48000[m];"
+ f"[0:a][m]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89:level=disabled,afade=t=out:st=27.4:d=0.6[au]",
+ "-map","[v]","-map","[au]","-c:v","libx264","-preset","veryfast","-crf","20","-c:a","aac","-b:a","160k","-t","28.0","-movflags","+faststart","hospital_apk_v5.mp4"]
 subprocess.run(ff,check=True); print("ok")
