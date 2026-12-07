@@ -13,3 +13,7 @@ Achha: 29 sec, saaf awaaz, ors.gov.in asli site, ant ki 3-step checklist.
 
 ## Review kab
 24 ghante: 8 Dec shaam | 3 din: 10 Dec shaam. Studio screenshot (stayed to watch) chahiye.
+
+## 7 Dec 20:25 (upload ke ~1.5 ghante baad)
+371 views, 1 like, 1 comment, 1 share; "viewers watching on loop". Channel: 13 subscribers.
+- Thumbnail me laal cover ki jagah beech ka sada OTP frame aaya. Upload karte waqt pencil se PEHLA frame (cover) chuno.
