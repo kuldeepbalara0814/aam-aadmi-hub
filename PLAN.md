@@ -26,3 +26,4 @@ Lambi video (30 Shorts ke baad dekhenge). SocialBlade.
 ## Baaki kaam
 - [ ] Tracker ko YouTube API se jodna: Google Cloud project (ya purana project), YouTube Data API v3 + YouTube Analytics API chalu, login file download, ek baar Allow. Sirf padhne ki ijazat.
 - [ ] Tracker ko Claude ke bina phone par chalane ka test.
+- [ ] MAAL.md banana (hook, topic, cover design, pose, Flow prompt; kisne diya, jaancha ya nahi). Malik ki haan hai; 8 Dec video se pehle.
