@@ -1,7 +1,8 @@
 # Plan (7 Dec 2026)
 | Din | Topic | Style |
 |---|---|---|
-| 7 | RBI EMI | sunrise |
+| 7 | Nakli hospital number thagi (UPLOAD HO GAYI) | news |
+| baad me | RBI EMI (bani hui) | sunrise |
 | 8 | Gemini for Bharat (registration 11 Dec tak) | blue |
 | 9 | UPI PIN | split |
 | 10 | TRAI speed niyam (lagu hone ki tareekh pehle jaancho) | forest |
