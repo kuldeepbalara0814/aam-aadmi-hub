@@ -22,3 +22,7 @@ Baaki videos 11 Dec tak ban jayein. Phone ki asli screen PC par scrcpy se record
 
 ## Abhi nahi
 Lambi video (30 Shorts ke baad dekhenge). SocialBlade.
+
+## Baaki kaam
+- [ ] Tracker ko YouTube API se jodna: Google Cloud project (ya purana project), YouTube Data API v3 + YouTube Analytics API chalu, login file download, ek baar Allow. Sirf padhne ki ijazat.
+- [ ] Tracker ko Claude ke bina phone par chalane ka test.
