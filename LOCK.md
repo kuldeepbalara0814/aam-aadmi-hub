@@ -1,0 +1,43 @@
+# Aam Aadmi Ke Kaam - LOCK (7 Dec 2026)
+Har kaam se pehle ye poora padho. Jawab ke upar likho: "LOCK padha: tareekh + aaj ke 3 niyam".
+Niyam sirf channel malik ki haan se badalta hai.
+
+## Channel
+- Faceless Hindi Shorts: sarkari kaam/naye niyam, thagi alert, phone aur AI jugaad.
+- Roz 1, shaam 7 baje. Upload sirf channel malik karta hai.
+- Malik ka chehra ya apni awaaz video me kabhi nahi.
+- Ek Short = ek topic. Har fact sarkari/official source se jaancha hua.
+
+## Video
+- 1080x1920 full screen. Safe jagah: x 60-900, y 220-1450. Upar patli progress bar.
+- Lambai 24-30 second. Har drishya 2-2.5 second se zyada nahi.
+- Pehla frame sabse dumdaar, 2-4 bade Hindi shabd.
+- Kam se kam 2 asli screenshot/recording (Play Store, official site, apna phone). Nakli screen kabhi nahi.
+- Ending 0-1 second. Bolkar subscribe/comment maangna band.
+- Upar ki patti ka rang series wala: Thagi alert laal, Naya niyam neela, Sarkari kaam hara, Phone/AI peela-narangi.
+- Baaki poora style roz naya; 7 din tak repeat nahi.
+- Pehle frame me peeche asli screenshot, aage mascot aur bade shabd.
+
+## Awaaz
+- Sirf Sarvam API: amit_hi_conversational (Bulbul V4 Flash).
+- Script poori Devanagari. Lambi chuppi kaato, speed 1.07x. Voice -6dB, BGM -24dB, SFX -14dB.
+- Banane se pehle bole gaye shabd jaancho.
+
+## Mascot
+- Hamesha asli mascot photo se: middle-aged aadmi, moochh, halka hara kurta, safed pajama.
+- Chehra, kapde, style kabhi nahi badalna. Hindi text AI image ke andar nahi, editor me.
+
+## Upload checklist (har video, sab tick)
+- [ ] Title 40-55 akshar, #shorts + 1 topic tag
+- [ ] Description: jankari, source link, "AI voice", disclaimer, 3-4 hashtag
+- [ ] WhatsApp link description me: https://whatsapp.com/channel/0029VbEVFX147XeJhwKeq12s
+- [ ] Wahi link pin comment me
+- [ ] Made for Kids = No, Paid promotion = No, AI use = Yes
+
+## Kabhi nahi
+- Kisi neta/mantri/anchor ka asli chehra cover par.
+- SynthID watermark hatana. Flow me bachchon wale drishya.
+- API key, PIN, OTP kisi file me.
+
+## Saath ki files
+CHECKLIST ye hi page (upar). TEAM.md = kaun kya karega. PLAN.md = aage ke topic. TRACKER.md = views.

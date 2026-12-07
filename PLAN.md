@@ -1,0 +1,24 @@
+# Plan (7 Dec 2026)
+| Din | Topic | Style |
+|---|---|---|
+| 7 | RBI EMI | sunrise |
+| 8 | Gemini for Bharat (registration 11 Dec tak) | blue |
+| 9 | UPI PIN | split |
+| 10 | TRAI speed niyam (lagu hone ki tareekh pehle jaancho) | forest |
+| 11 | Online shopping niyam | news |
+| 12 | QR fraud | pop |
+| 13 | WhatsApp security | neon |
+
+11 Dec batch: Golden hour 1930, Emergency SOS, videsh naukri fraud, phishing link, password, AI privacy, Sanchar Saathi.
+
+## Aazmane wale idea
+3 second me nakli pakdo; mascot vs scammer; ek hi character wali 5 fraud kahaniyan; kagzaat ki expiry; comment se video; 1 Jan aur 1 Feb ke niyam.
+
+## Title
+Niyam ka naam nahi, jeb ka asar: "Home loan hai? EMI itni badhegi".
+
+## 12-13 Dec ke baad
+Baaki videos 11 Dec tak ban jayein. Phone ki asli screen PC par scrcpy se record ho sakti hai.
+
+## Abhi nahi
+Lambi video (30 Shorts ke baad dekhenge). SocialBlade.
