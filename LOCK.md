@@ -48,4 +48,5 @@ Roz LOCK se chalo aur kam se kam 1% sudhaar karo; pichhli video se kharab kuch n
 - API key, PIN, OTP kisi file me.
 
 ## Saath ki files
+SUDHAAR.md = pichhli video ki kamiyan; nayi video se pehle padho.
 CHECKLIST ye hi page (upar). TEAM.md = kaun kya karega. PLAN.md = aage ke topic. TRACKER.md = views.
