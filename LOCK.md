@@ -27,6 +27,11 @@ Niyam sirf channel malik ki haan se badalta hai.
 - Hamesha asli mascot photo se: middle-aged aadmi, moochh, halka hara kurta, safed pajama.
 - Chehra, kapde, style kabhi nahi badalna. Hindi text AI image ke andar nahi, editor me.
 
+## Thumbnail aur viral tareeka
+- Pehla frame hi cover: 2-3 line bade bold Hindi, laal/peeli/neeli patti, bada number, saath mascot, full screen.
+- Pehle second me harkat. News ki tarah nahi, "ek aadmi ke saath ye hua" jaisi kahani.
+- Title me jeb ka asar. Har 2 second me naya drishya, caption 2-3 shabd.
+
 ## Upload checklist (har video, sab tick)
 - [ ] Title 40-55 akshar, #shorts + 1 topic tag
 - [ ] Description: jankari, source link, "AI voice", disclaimer, 3-4 hashtag
