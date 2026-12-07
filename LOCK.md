@@ -1,6 +1,7 @@
 # Aam Aadmi Ke Kaam - LOCK (7 Dec 2026)
 Har kaam se pehle ye poora padho. Jawab ke upar likho: "LOCK padha: tareekh + aaj ke 3 niyam".
 Niyam sirf channel malik ki haan se badalta hai.
+Roz LOCK se chalo aur kam se kam 1% sudhaar karo; pichhli video se kharab kuch na ho.
 
 ## Channel
 - Faceless Hindi Shorts: sarkari kaam/naye niyam, thagi alert, phone aur AI jugaad.
