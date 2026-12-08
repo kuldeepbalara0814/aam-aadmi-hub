@@ -21,3 +21,4 @@ Achha: 29 sec, saaf awaaz, ors.gov.in asli site, ant ki 3-step checklist.
 ## 8 Dec (4xmlaGLS4L8)
 - Thumbnail phir beech ka frame (₹15,000) aaya: upload se PEHLE pencil se pehla frame chuno.
 - Cartoon clip ka daayan haath kinare se kata dikha: agli baar crop jaancho.
+- Thumbnail (malik ne kaha, 8 Dec): har video me upload ke baad Studio me edit karke lagana. Ruflo cover jpg Gallery ke Camera album me rakhe.

@@ -40,6 +40,7 @@ Roz LOCK se chalo aur kam se kam 1% sudhaar karo; pichhli video se kharab kuch n
 - [ ] Description: jankari, source link, "AI voice", disclaimer, 3-4 hashtag
 - [ ] WhatsApp link description me: https://whatsapp.com/channel/0029VbEVFX147XeJhwKeq12s
 - [ ] Wahi link pin comment me
+- [ ] Upload ke baad YouTube Studio me edit karke thumbnail (cover photo) lagao, har baar
 - [ ] Made for Kids = No, Paid promotion = No, AI use = Yes
 
 ## Kabhi nahi
