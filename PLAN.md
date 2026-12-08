@@ -3,7 +3,8 @@
 |---|---|---|
 | 7 | Nakli hospital number thagi (UPLOAD HO GAYI) | news |
 | baad me | RBI EMI (bani hui) | sunrise |
-| 8 | Gemini for Bharat (registration 11 Dec tak) | blue |
+| 8 | Parcel me drugs thagi (UPLOAD HO GAYI) | slate |
+| baaki | Gemini for Bharat (registration 11 Dec tak) | blue |
 | 9 | UPI PIN | split |
 | 10 | TRAI speed niyam (lagu hone ki tareekh pehle jaancho) | forest |
 | 11 | Online shopping niyam | news |

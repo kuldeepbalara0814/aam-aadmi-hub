@@ -38,6 +38,7 @@ def wrap(t,size,maxw):
     return out
 # ---------------- themes (palette + font + decoration + card style) -------------
 TH={
+ "slate":  dict(font="Mukta ExtraBold",bg="0F172A",ink="FFFFFF",sub="CBD5E1",acc="D90429",acc2="FFD60A",card="1E293B",cardink="FFFFFF",deco="none",cs="glow",sbg="FFFFFF",dis="94A3B8"),
  "neon":   dict(font="Mukta ExtraBold",bg="0E1033",ink="FFFFFF",sub="B9C0FF",acc="2EF2D0",acc2="FF4FA3",card="1C2060",cardink="FFFFFF",deco="grid",cs="glow",sbg="FFFFFF",dis="9AA3FF"),
  "sunrise":dict(font="Hind",bg="FFF1DC",ink="3B1F0E",sub="7A4A2A",acc="F26B1D",acc2="1B7F5C",card="FFFFFF",cardink="3B1F0E",deco="sun",cs="sticker",sbg="3B1F0E",dis="7A4A2A"),
  "news":   dict(font="Rozha One",bg="F4F1EA",ink="111111",sub="444444",acc="C1121F",acc2="111111",card="FFFFFF",cardink="111111",deco="news",cs="sharp",sbg="111111",dis="555555"),
