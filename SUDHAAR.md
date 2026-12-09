@@ -22,3 +22,14 @@ Achha: 29 sec, saaf awaaz, ors.gov.in asli site, ant ki 3-step checklist.
 - Thumbnail phir beech ka frame (₹15,000) aaya: upload se PEHLE pencil se pehla frame chuno.
 - Cartoon clip ka daayan haath kinare se kata dikha: agli baar crop jaancho.
 - Thumbnail (malik ne kaha, 8 Dec): har video me upload ke baad Studio me edit karke lagana. Ruflo cover jpg Gallery ke Camera album me rakhe.
+
+## 9 Dec (sona/rhenium Short) - aaj ke 1% sudhar, KAL SE YE FIX RAHENGE
+1. Cover = sawal wala hook + akhbar/screenshot crop + mascot (sirf sada heading nahi).
+2. Screenshot crop karke saaf; akhbar ko 3x upscale + sharpen; asli bada e-paper mile to wahi.
+3. Mascot ki harkat har scene ke asli start-time par (scene start = cumulative durs + 0.3 gap; scene-detect se jaancho).
+4. Akhbar/news ka daawa "X ki jaanch me khulasa" bolo, description me "swatantra roop se nahi parkha".
+5. Title/description/pin comment alag files; thumbnail jpg folder + Gallery me; upload ke baad Studio me edit karke lagao.
+6. Title 40-55 akshar gino (aaj pehle 56 nikla).
+## Kal ka NAYA 1% (rule: pichhli se kharab kuch nahi, ek nayi sudhaar)
+- Akhbar ka text ab bhi chhota: agle Short me bada zoom/alag shot ya text overlay se mukhya line dobara bolo.
+- Cartoon ka daayan haath clip me kinare se kata dikha (8 Dec): crop jaancho.
