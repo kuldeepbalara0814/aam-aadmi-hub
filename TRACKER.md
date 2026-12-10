@@ -12,6 +12,6 @@ Aakhri jaanch: 2026-12-10 18:54 (public views; 'stayed %' sirf YouTube Studio me
 | [SBI card है तो रुको! आज से extra पैसा कट](https://youtube.com/shorts/YApkI89xdW0) | 99 | +0 | theek |
 | [अंग्रेज़ी नहीं आती? हिंदी में बोलो, AI ज](https://youtube.com/shorts/5d7YXqY6G-Y) | 61 | +0 | theek |
 | [Phone hack से बचने की 3 सावधानी — और ये ](https://youtube.com/shorts/VCTNxMUBTUw) | 36 | +0 | lamba (60 akshar) |
-| [विदेश नौकरी? ₹2 लाख देने से पहले रुको](https://youtube.com/shorts/vKSHFFFsbhw) | 11 | +0 | theek |
+| [विदेश नौकरी? ₹2 लाख देने से पहले रुको](https://youtube.com/shorts/vKSHFFFsbhw) | 13 | +2 | theek |
 | [Mobile memory भर गई? ये 3 चीज़ें साफ़ कर](https://youtube.com/shorts/BiqrsTv_7-k) | 8 | +0 | lamba (61 akshar) |
 | [लाइसेंस घर भूल गए? फ़ोन में रखो, सरकारी ](https://youtube.com/shorts/oy-B1P7fynw) | 8 | +0 | theek |
