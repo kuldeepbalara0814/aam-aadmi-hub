@@ -37,3 +37,9 @@ Achha: 29 sec, saaf awaaz, ors.gov.in asli site, ant ki 3-step checklist.
 ## 10 Dec (videsh naukri)
 - Achha: naya full-screen style (malik: video achha hai).
 - Kami: hook/cover pic kamzor lagi. Agli baar: ek bada chehra close-up + 2-3 bade shabd, pic poori screen par, beech me bheed nahi.
+
+## 10 Dec upload (vKSHFFFsbhw) - jo kaam aaya, aage rakho
+- Hook: AI pic full screen, upar khali jagah me 2-3 bade shabd + ~1 sec par "ठगी!" stamp (thump). Image prompt me upar ki jagah khali maango.
+- Har lambe scene me beech me zoom punch; chhota sarkari text do badi lines me kaato.
+- Safe zone: neeche ~1450 ke baad aur daayen ~900 ke baad zaroori text nahi.
+- Thumbnail upload ke baad Studio me lagana (YouTube beech ka frame uthata hai).
