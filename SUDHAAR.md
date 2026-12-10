@@ -33,3 +33,7 @@ Achha: 29 sec, saaf awaaz, ors.gov.in asli site, ant ki 3-step checklist.
 ## Kal ka NAYA 1% (rule: pichhli se kharab kuch nahi, ek nayi sudhaar)
 - Akhbar ka text ab bhi chhota: agle Short me bada zoom/alag shot ya text overlay se mukhya line dobara bolo.
 - Cartoon ka daayan haath clip me kinare se kata dikha (8 Dec): crop jaancho.
+
+## 10 Dec (videsh naukri)
+- Achha: naya full-screen style (malik: video achha hai).
+- Kami: hook/cover pic kamzor lagi. Agli baar: ek bada chehra close-up + 2-3 bade shabd, pic poori screen par, beech me bheed nahi.
