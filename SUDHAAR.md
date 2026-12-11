@@ -43,3 +43,10 @@ Achha: 29 sec, saaf awaaz, ors.gov.in asli site, ant ki 3-step checklist.
 - Har lambe scene me beech me zoom punch; chhota sarkari text do badi lines me kaato.
 - Safe zone: neeche ~1450 ke baad aur daayen ~900 ke baad zaroori text nahi.
 - Thumbnail upload ke baad Studio me lagana (YouTube beech ka frame uthata hai).
+
+## 11 Dec (bijli bill) - malik: "aage se aisa hi banaya karo"
+- Thumbnail/pehla frame: photo me chehra bada, upar "ठगी अलर्ट" patti, 2 line ke bade shabd (safed + peela), neeche laal "रुको!" stamp.
+- Asli screenshot: sirf kaam ki line crop karo, badi dikhao, peela marker line-dar-line chale, upar chhota Hindi card.
+- Khabar/PIB ka saboot saaf tareekh ke saath; nakli vs asli SMS side-by-side ("नमूना" likha ho).
+- Top-left mascot + channel naam pill, 3 shabd wale caption, loop ending, apna banaya music (-14 LUFS).
+- Dhaancha yahi rahe; rang aur andaaz LOCK ke hisaab se roz naya.
