@@ -5,7 +5,7 @@ Roz LOCK se chalo aur kam se kam 1% sudhaar karo; pichhli video se kharab kuch n
 
 ## Channel
 - Faceless Hindi Shorts: sarkari kaam/naye niyam, thagi alert, phone aur AI jugaad.
-- Roz 1, shaam 7 baje. Upload sirf channel malik karta hai.
+- Roz 1, shaam 6:00-6:30 (11 Dec se; pehle 7 baje). Upload sirf channel malik karta hai.
 - Malik ka chehra ya apni awaaz video me kabhi nahi.
 - Ek Short = ek topic. Har fact sarkari/official source se jaancha hua.
 
@@ -36,7 +36,7 @@ Roz LOCK se chalo aur kam se kam 1% sudhaar karo; pichhli video se kharab kuch n
 - Title me jeb ka asar. Har 2 second me naya drishya, caption 2-3 shabd.
 
 ## Upload checklist (har video, sab tick)
-- [ ] Title 40-55 akshar, #shorts + 1 topic tag
+- [ ] Title 40-55 akshar, title me hashtag nahi (11 Dec se); hashtag description me
 - [ ] Description: jankari, source link, "AI voice", disclaimer, 3-4 hashtag
 - [ ] WhatsApp link description me: https://whatsapp.com/channel/0029VbEVFX147XeJhwKeq12s
 - [ ] Wahi link pin comment me
@@ -49,5 +49,5 @@ Roz LOCK se chalo aur kam se kam 1% sudhaar karo; pichhli video se kharab kuch n
 - API key, PIN, OTP kisi file me.
 
 ## Saath ki files
-SUDHAAR.md = pichhli video ki kamiyan; nayi video se pehle padho.
+FORMULA.md = Short ka dhaancha (11 Dec). SUDHAAR.md = pichhli video ki kamiyan; nayi video se pehle padho.
 CHECKLIST ye hi page (upar). TEAM.md = kaun kya karega. PLAN.md = aage ke topic. TRACKER.md = views.
